@@ -13001,6 +13001,18 @@
      "39",
      "30"
     ]
+   },
+   {
+    "empresa": "Americanas (NY)",
+    "juego": "PowerBall",
+    "numeros": [
+     "38",
+     "25",
+     "67",
+     "01",
+     "44",
+     "02"
+    ]
    }
   ],
   "2026-11-29": [
@@ -13203,6 +13215,42 @@
      "27",
      "73",
      "07"
+    ]
+   },
+   {
+    "empresa": "Anguila",
+    "juego": "Anguila 9:00 PM",
+    "numeros": [
+     "54",
+     "68",
+     "30"
+    ]
+   },
+   {
+    "empresa": "Americanas (NY)",
+    "juego": "Florida Noche",
+    "numeros": [
+     "78",
+     "10",
+     "74"
+    ]
+   },
+   {
+    "empresa": "Americanas (NY)",
+    "juego": "New York Noche",
+    "numeros": [
+     "52",
+     "54",
+     "40"
+    ]
+   },
+   {
+    "empresa": "La Suerte",
+    "juego": "La Suerte Tarde",
+    "numeros": [
+     "02",
+     "70",
+     "34"
     ]
    }
   ]
