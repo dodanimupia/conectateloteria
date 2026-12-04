@@ -14611,6 +14611,35 @@
      "30"
     ]
    }
+  ],
+  "2026-12-04": [
+   {
+    "empresa": "Anguila",
+    "juego": "Anguila 10:00 AM",
+    "numeros": [
+     "09",
+     "44",
+     "64"
+    ]
+   },
+   {
+    "empresa": "LoteDom",
+    "juego": "LoteDom Día",
+    "numeros": [
+     "01",
+     "40",
+     "10"
+    ]
+   },
+   {
+    "empresa": "La Primera",
+    "juego": "La Primera Día",
+    "numeros": [
+     "90",
+     "50",
+     "91"
+    ]
+   }
   ]
  }
 }
