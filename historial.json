@@ -14998,6 +14998,41 @@
      "18",
      "98"
     ]
+   },
+   {
+    "empresa": "Loteka",
+    "juego": "Quiniela Loteka Noche",
+    "numeros": [
+     "66",
+     "87",
+     "33"
+    ]
+   },
+   {
+    "empresa": "Lotería Real",
+    "juego": "Loto Real",
+    "numeros": [
+     "32",
+     "33",
+     "17",
+     "02",
+     "25",
+     "18"
+    ]
+   }
+  ],
+  "2026-12-05": [
+   {
+    "empresa": "Americanas (NY)",
+    "juego": "Mega Millions",
+    "numeros": [
+     "10",
+     "17",
+     "23",
+     "33",
+     "49",
+     "13"
+    ]
    }
   ]
  }
