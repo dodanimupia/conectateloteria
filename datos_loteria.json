@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T17:33:24-04:00",
+  "actualizado": "2026-12-05T22:44:08-04:00",
   "zona_horaria": "America/Santo_Domingo",
   "fuente": "https://turifamax.com/api/v1/resultados",
   "en_vivo": true,
@@ -31,24 +31,24 @@
     {
       "empresa": "Anguila",
       "juego": "Anguila 9:00 PM",
-      "fecha": "04-12",
-      "fecha_iso": "2026-12-04",
+      "fecha": "05-12",
+      "fecha_iso": "2026-12-05",
       "numeros": [
-        "83",
-        "79",
-        "59"
+        "77",
+        "54",
+        "79"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "Anguila",
       "juego": "Anguila 6:00 PM",
-      "fecha": "04-12",
-      "fecha_iso": "2026-12-04",
+      "fecha": "05-12",
+      "fecha_iso": "2026-12-05",
       "numeros": [
-        "29",
-        "08",
-        "24"
+        "04",
+        "19",
+        "49"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -91,12 +91,12 @@
     {
       "empresa": "King Lottery",
       "juego": "King Lottery Noche",
-      "fecha": "04-12",
-      "fecha_iso": "2026-12-04",
+      "fecha": "05-12",
+      "fecha_iso": "2026-12-05",
       "numeros": [
-        "83",
-        "86",
-        "58"
+        "44",
+        "91",
+        "97"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -115,12 +115,12 @@
     {
       "empresa": "Leidsa",
       "juego": "Quiniela Leidsa",
-      "fecha": "04-12",
-      "fecha_iso": "2026-12-04",
+      "fecha": "05-12",
+      "fecha_iso": "2026-12-05",
       "numeros": [
-        "11",
-        "77",
-        "32"
+        "57",
+        "21",
+        "50"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -139,52 +139,52 @@
     {
       "empresa": "Loteka",
       "juego": "Quiniela Loteka Noche",
-      "fecha": "04-12",
-      "fecha_iso": "2026-12-04",
+      "fecha": "05-12",
+      "fecha_iso": "2026-12-05",
       "numeros": [
-        "66",
-        "87",
-        "33"
+        "00",
+        "79",
+        "64"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "Leidsa",
       "juego": "Loto Pool",
-      "fecha": "04-12",
-      "fecha_iso": "2026-12-04",
+      "fecha": "05-12",
+      "fecha_iso": "2026-12-05",
       "numeros": [
-        "21",
-        "09",
-        "31",
-        "02",
-        "22"
+        "04",
+        "27",
+        "13",
+        "10",
+        "18"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "Loteka",
       "juego": "Mega Chances",
-      "fecha": "04-12",
-      "fecha_iso": "2026-12-04",
+      "fecha": "05-12",
+      "fecha_iso": "2026-12-05",
       "numeros": [
-        "02",
-        "77",
+        "29",
+        "60",
         "11",
-        "88",
-        "10"
+        "24",
+        "63"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "Lotería Nacional",
       "juego": "Lotería Nacional",
-      "fecha": "04-12",
-      "fecha_iso": "2026-12-04",
+      "fecha": "05-12",
+      "fecha_iso": "2026-12-05",
       "numeros": [
-        "63",
-        "52",
-        "82"
+        "83",
+        "74",
+        "69"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -215,12 +215,12 @@
     {
       "empresa": "Leidsa",
       "juego": "Pega 3 Más",
-      "fecha": "04-12",
-      "fecha_iso": "2026-12-04",
+      "fecha": "05-12",
+      "fecha_iso": "2026-12-05",
       "numeros": [
-        "06",
-        "11",
-        "17"
+        "33",
+        "29",
+        "39"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -239,12 +239,12 @@
     {
       "empresa": "La Primera",
       "juego": "Primera Noche",
-      "fecha": "04-12",
-      "fecha_iso": "2026-12-04",
+      "fecha": "05-12",
+      "fecha_iso": "2026-12-05",
       "numeros": [
-        "28",
-        "70",
-        "19"
+        "29",
+        "74",
+        "20"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -263,12 +263,12 @@
     {
       "empresa": "La Suerte",
       "juego": "La Suerte Tarde",
-      "fecha": "04-12",
-      "fecha_iso": "2026-12-04",
+      "fecha": "05-12",
+      "fecha_iso": "2026-12-05",
       "numeros": [
-        "62",
-        "32",
-        "03"
+        "13",
+        "70",
+        "29"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -287,29 +287,29 @@
     {
       "empresa": "Leidsa",
       "juego": "Super Kino TV",
-      "fecha": "04-12",
-      "fecha_iso": "2026-12-04",
+      "fecha": "05-12",
+      "fecha_iso": "2026-12-05",
       "numeros": [
-        "34",
-        "81",
-        "56",
-        "10",
-        "82",
-        "32",
-        "39",
-        "27",
-        "83",
-        "58",
-        "70",
-        "30",
-        "45",
+        "75",
         "64",
+        "62",
+        "45",
+        "21",
+        "55",
+        "28",
+        "56",
         "20",
-        "60",
-        "43",
-        "65",
-        "24",
-        "78"
+        "35",
+        "26",
+        "49",
+        "37",
+        "78",
+        "38",
+        "70",
+        "17",
+        "52",
+        "72",
+        "73"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -376,17 +376,17 @@
     {
       "empresa": "Leidsa",
       "juego": "Loto - Loto Más",
-      "fecha": "02-12",
-      "fecha_iso": "2026-12-02",
+      "fecha": "05-12",
+      "fecha_iso": "2026-12-05",
       "numeros": [
-        "29",
-        "22",
-        "19",
-        "40",
-        "02",
-        "11",
-        "04",
-        "03"
+        "09",
+        "31",
+        "21",
+        "24",
+        "18",
+        "05",
+        "06",
+        "13"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -4306,8 +4306,7 @@
         "11",
         "04",
         "03"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Lotería Real",
@@ -5089,8 +5088,7 @@
         "29",
         "08",
         "24"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Americanas (NY)",
@@ -5145,8 +5143,7 @@
         "28",
         "70",
         "19"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Lotería Real",
@@ -5168,8 +5165,7 @@
         "62",
         "32",
         "03"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "La Suerte",
@@ -5191,8 +5187,7 @@
         "63",
         "52",
         "82"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Lotería Nacional",
@@ -5217,8 +5212,7 @@
         "06",
         "11",
         "17"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Leidsa",
@@ -5246,8 +5240,7 @@
         "65",
         "24",
         "78"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Leidsa",
@@ -5258,8 +5251,7 @@
         "11",
         "77",
         "32"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Leidsa",
@@ -5272,8 +5264,7 @@
         "31",
         "02",
         "22"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Lotería Real",
@@ -5345,8 +5336,7 @@
         "11",
         "88",
         "10"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Loteka",
@@ -5496,8 +5486,7 @@
         "83",
         "79",
         "59"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "King Lottery",
@@ -5508,8 +5497,7 @@
         "83",
         "86",
         "58"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Haiti Bolet",
@@ -5544,8 +5532,7 @@
         "66",
         "87",
         "33"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Lotería Real",
@@ -5694,6 +5681,188 @@
         "32",
         "14",
         "79"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Anguila",
+      "juego": "Anguila 9:00 PM",
+      "fecha": "05-12",
+      "fecha_iso": "2026-12-05",
+      "numeros": [
+        "77",
+        "54",
+        "79"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Anguila",
+      "juego": "Anguila 6:00 PM",
+      "fecha": "05-12",
+      "fecha_iso": "2026-12-05",
+      "numeros": [
+        "04",
+        "19",
+        "49"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "King Lottery",
+      "juego": "King Lottery Noche",
+      "fecha": "05-12",
+      "fecha_iso": "2026-12-05",
+      "numeros": [
+        "44",
+        "91",
+        "97"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Leidsa",
+      "juego": "Quiniela Leidsa",
+      "fecha": "05-12",
+      "fecha_iso": "2026-12-05",
+      "numeros": [
+        "57",
+        "21",
+        "50"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Loteka",
+      "juego": "Quiniela Loteka Noche",
+      "fecha": "05-12",
+      "fecha_iso": "2026-12-05",
+      "numeros": [
+        "00",
+        "79",
+        "64"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Leidsa",
+      "juego": "Loto - Loto Más",
+      "fecha": "05-12",
+      "fecha_iso": "2026-12-05",
+      "numeros": [
+        "09",
+        "31",
+        "21",
+        "24",
+        "18",
+        "05",
+        "06",
+        "13"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Leidsa",
+      "juego": "Loto Pool",
+      "fecha": "05-12",
+      "fecha_iso": "2026-12-05",
+      "numeros": [
+        "04",
+        "27",
+        "13",
+        "10",
+        "18"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Loteka",
+      "juego": "Mega Chances",
+      "fecha": "05-12",
+      "fecha_iso": "2026-12-05",
+      "numeros": [
+        "29",
+        "60",
+        "11",
+        "24",
+        "63"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Lotería Nacional",
+      "juego": "Lotería Nacional",
+      "fecha": "05-12",
+      "fecha_iso": "2026-12-05",
+      "numeros": [
+        "83",
+        "74",
+        "69"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Leidsa",
+      "juego": "Pega 3 Más",
+      "fecha": "05-12",
+      "fecha_iso": "2026-12-05",
+      "numeros": [
+        "33",
+        "29",
+        "39"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "La Primera",
+      "juego": "Primera Noche",
+      "fecha": "05-12",
+      "fecha_iso": "2026-12-05",
+      "numeros": [
+        "29",
+        "74",
+        "20"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "La Suerte",
+      "juego": "La Suerte Tarde",
+      "fecha": "05-12",
+      "fecha_iso": "2026-12-05",
+      "numeros": [
+        "13",
+        "70",
+        "29"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Leidsa",
+      "juego": "Super Kino TV",
+      "fecha": "05-12",
+      "fecha_iso": "2026-12-05",
+      "numeros": [
+        "75",
+        "64",
+        "62",
+        "45",
+        "21",
+        "55",
+        "28",
+        "56",
+        "20",
+        "35",
+        "26",
+        "49",
+        "37",
+        "78",
+        "38",
+        "70",
+        "17",
+        "52",
+        "72",
+        "73"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     }
