@@ -16326,6 +16326,18 @@
      "41",
      "02"
     ]
+   },
+   {
+    "empresa": "Americanas (NY)",
+    "juego": "PowerBall",
+    "numeros": [
+     "47",
+     "19",
+     "60",
+     "46",
+     "11",
+     "05"
+    ]
    }
   ],
   "2026-12-10": [
@@ -16558,6 +16570,89 @@
      "18",
      "51",
      "77"
+    ]
+   },
+   {
+    "empresa": "Americanas (NY)",
+    "juego": "Florida Noche",
+    "numeros": [
+     "80",
+     "23",
+     "15"
+    ]
+   },
+   {
+    "empresa": "Americanas (NY)",
+    "juego": "New York Noche",
+    "numeros": [
+     "04",
+     "57",
+     "85"
+    ]
+   }
+  ],
+  "2026-12-11": [
+   {
+    "empresa": "Anguila",
+    "juego": "Anguila 10:00 AM",
+    "numeros": [
+     "09",
+     "61",
+     "15"
+    ]
+   },
+   {
+    "empresa": "Anguila",
+    "juego": "Anguila 1:00 PM",
+    "numeros": [
+     "72",
+     "51",
+     "85"
+    ]
+   },
+   {
+    "empresa": "King Lottery",
+    "juego": "King Lottery Día",
+    "numeros": [
+     "04",
+     "56",
+     "57"
+    ]
+   },
+   {
+    "empresa": "LoteDom",
+    "juego": "LoteDom Día",
+    "numeros": [
+     "68",
+     "57",
+     "45"
+    ]
+   },
+   {
+    "empresa": "La Primera",
+    "juego": "La Primera Día",
+    "numeros": [
+     "09",
+     "97",
+     "50"
+    ]
+   },
+   {
+    "empresa": "Lotería Real",
+    "juego": "Quiniela Real",
+    "numeros": [
+     "24",
+     "57",
+     "95"
+    ]
+   },
+   {
+    "empresa": "La Suerte",
+    "juego": "La Suerte Día",
+    "numeros": [
+     "74",
+     "24",
+     "03"
     ]
    }
   ]
