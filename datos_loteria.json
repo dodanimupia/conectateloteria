@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T03:20:01-04:00",
+  "actualizado": "2026-12-18T14:57:40-04:00",
   "zona_horaria": "America/Santo_Domingo",
   "fuente": "https://turifamax.com/api/v1/resultados",
   "en_vivo": true,
@@ -7,24 +7,24 @@
     {
       "empresa": "Anguila",
       "juego": "Anguila 10:00 AM",
-      "fecha": "17-12",
-      "fecha_iso": "2026-12-17",
+      "fecha": "18-12",
+      "fecha_iso": "2026-12-18",
       "numeros": [
-        "23",
-        "46",
-        "22"
+        "98",
+        "73",
+        "76"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "Anguila",
       "juego": "Anguila 1:00 PM",
-      "fecha": "17-12",
-      "fecha_iso": "2026-12-17",
+      "fecha": "18-12",
+      "fecha_iso": "2026-12-18",
       "numeros": [
-        "06",
-        "38",
-        "77"
+        "61",
+        "42",
+        "87"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -55,12 +55,12 @@
     {
       "empresa": "Americanas (NY)",
       "juego": "Florida Día",
-      "fecha": "17-12",
-      "fecha_iso": "2026-12-17",
+      "fecha": "18-12",
+      "fecha_iso": "2026-12-18",
       "numeros": [
-        "65",
-        "58",
-        "26"
+        "95",
+        "25",
+        "34"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -79,12 +79,12 @@
     {
       "empresa": "Lotería Nacional",
       "juego": "Gana Más",
-      "fecha": "17-12",
-      "fecha_iso": "2026-12-17",
+      "fecha": "18-12",
+      "fecha_iso": "2026-12-18",
       "numeros": [
-        "11",
-        "53",
-        "94"
+        "07",
+        "30",
+        "99"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -103,12 +103,12 @@
     {
       "empresa": "King Lottery",
       "juego": "King Lottery Día",
-      "fecha": "17-12",
-      "fecha_iso": "2026-12-17",
+      "fecha": "18-12",
+      "fecha_iso": "2026-12-18",
       "numeros": [
-        "18",
         "59",
-        "43"
+        "82",
+        "58"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -127,12 +127,12 @@
     {
       "empresa": "LoteDom",
       "juego": "LoteDom Día",
-      "fecha": "17-12",
-      "fecha_iso": "2026-12-17",
+      "fecha": "18-12",
+      "fecha_iso": "2026-12-18",
       "numeros": [
-        "08",
-        "81",
-        "70"
+        "20",
+        "73",
+        "61"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -274,12 +274,12 @@
     {
       "empresa": "La Primera",
       "juego": "La Primera Día",
-      "fecha": "17-12",
-      "fecha_iso": "2026-12-17",
+      "fecha": "18-12",
+      "fecha_iso": "2026-12-18",
       "numeros": [
-        "67",
-        "53",
-        "37"
+        "99",
+        "09",
+        "08"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -298,12 +298,12 @@
     {
       "empresa": "Lotería Real",
       "juego": "Quiniela Real",
-      "fecha": "17-12",
-      "fecha_iso": "2026-12-17",
+      "fecha": "18-12",
+      "fecha_iso": "2026-12-18",
       "numeros": [
-        "87",
-        "40",
-        "12"
+        "60",
+        "59",
+        "20"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -322,12 +322,12 @@
     {
       "empresa": "La Suerte",
       "juego": "La Suerte Día",
-      "fecha": "17-12",
-      "fecha_iso": "2026-12-17",
+      "fecha": "18-12",
+      "fecha_iso": "2026-12-18",
       "numeros": [
-        "49",
-        "88",
-        "00"
+        "60",
+        "53",
+        "89"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -4084,8 +4084,7 @@
         "23",
         "46",
         "22"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Anguila",
@@ -4096,8 +4095,7 @@
         "06",
         "38",
         "77"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Americanas (NY)",
@@ -4108,8 +4106,7 @@
         "65",
         "58",
         "26"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "King Lottery",
@@ -4120,8 +4117,7 @@
         "18",
         "59",
         "43"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "LoteDom",
@@ -4132,8 +4128,7 @@
         "08",
         "81",
         "70"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "La Primera",
@@ -4144,8 +4139,7 @@
         "67",
         "53",
         "37"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Lotería Real",
@@ -4156,8 +4150,7 @@
         "87",
         "40",
         "12"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "La Suerte",
@@ -4168,8 +4161,7 @@
         "49",
         "88",
         "00"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Anguila",
@@ -4204,8 +4196,7 @@
         "11",
         "53",
         "94"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "King Lottery",
@@ -4411,6 +4402,114 @@
         "63",
         "45",
         "84"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Anguila",
+      "juego": "Anguila 10:00 AM",
+      "fecha": "18-12",
+      "fecha_iso": "2026-12-18",
+      "numeros": [
+        "98",
+        "73",
+        "76"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Anguila",
+      "juego": "Anguila 1:00 PM",
+      "fecha": "18-12",
+      "fecha_iso": "2026-12-18",
+      "numeros": [
+        "61",
+        "42",
+        "87"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Americanas (NY)",
+      "juego": "Florida Día",
+      "fecha": "18-12",
+      "fecha_iso": "2026-12-18",
+      "numeros": [
+        "95",
+        "25",
+        "34"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Lotería Nacional",
+      "juego": "Gana Más",
+      "fecha": "18-12",
+      "fecha_iso": "2026-12-18",
+      "numeros": [
+        "07",
+        "30",
+        "99"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "King Lottery",
+      "juego": "King Lottery Día",
+      "fecha": "18-12",
+      "fecha_iso": "2026-12-18",
+      "numeros": [
+        "59",
+        "82",
+        "58"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "LoteDom",
+      "juego": "LoteDom Día",
+      "fecha": "18-12",
+      "fecha_iso": "2026-12-18",
+      "numeros": [
+        "20",
+        "73",
+        "61"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "La Primera",
+      "juego": "La Primera Día",
+      "fecha": "18-12",
+      "fecha_iso": "2026-12-18",
+      "numeros": [
+        "99",
+        "09",
+        "08"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Lotería Real",
+      "juego": "Quiniela Real",
+      "fecha": "18-12",
+      "fecha_iso": "2026-12-18",
+      "numeros": [
+        "60",
+        "59",
+        "20"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "La Suerte",
+      "juego": "La Suerte Día",
+      "fecha": "18-12",
+      "fecha_iso": "2026-12-18",
+      "numeros": [
+        "60",
+        "53",
+        "89"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     }
