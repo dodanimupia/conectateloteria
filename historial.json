@@ -18469,6 +18469,33 @@
      "53",
      "89"
     ]
+   },
+   {
+    "empresa": "Anguila",
+    "juego": "Anguila 6:00 PM",
+    "numeros": [
+     "50",
+     "90",
+     "42"
+    ]
+   },
+   {
+    "empresa": "Americanas (NY)",
+    "juego": "New York Tarde",
+    "numeros": [
+     "44",
+     "20",
+     "65"
+    ]
+   },
+   {
+    "empresa": "La Suerte",
+    "juego": "La Suerte Tarde",
+    "numeros": [
+     "37",
+     "40",
+     "78"
+    ]
    }
   ]
  }
