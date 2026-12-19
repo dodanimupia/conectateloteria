@@ -18729,6 +18729,33 @@
      "17",
      "89"
     ]
+   },
+   {
+    "empresa": "Anguila",
+    "juego": "Anguila 6:00 PM",
+    "numeros": [
+     "77",
+     "12",
+     "89"
+    ]
+   },
+   {
+    "empresa": "La Primera",
+    "juego": "Primera Noche",
+    "numeros": [
+     "53",
+     "35",
+     "30"
+    ]
+   },
+   {
+    "empresa": "La Suerte",
+    "juego": "La Suerte Tarde",
+    "numeros": [
+     "36",
+     "71",
+     "89"
+    ]
    }
   ]
  }

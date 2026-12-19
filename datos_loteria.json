@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T16:32:41-04:00",
+  "actualizado": "2026-12-19T19:28:15-04:00",
   "zona_horaria": "America/Santo_Domingo",
   "fuente": "https://turifamax.com/api/v1/resultados",
   "en_vivo": true,
@@ -43,12 +43,12 @@
     {
       "empresa": "Anguila",
       "juego": "Anguila 6:00 PM",
-      "fecha": "18-12",
-      "fecha_iso": "2026-12-18",
+      "fecha": "19-12",
+      "fecha_iso": "2026-12-19",
       "numeros": [
-        "50",
-        "90",
-        "42"
+        "77",
+        "12",
+        "89"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -239,12 +239,12 @@
     {
       "empresa": "La Primera",
       "juego": "Primera Noche",
-      "fecha": "18-12",
-      "fecha_iso": "2026-12-18",
+      "fecha": "19-12",
+      "fecha_iso": "2026-12-19",
       "numeros": [
-        "43",
-        "31",
-        "74"
+        "53",
+        "35",
+        "30"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -263,12 +263,12 @@
     {
       "empresa": "La Suerte",
       "juego": "La Suerte Tarde",
-      "fecha": "18-12",
-      "fecha_iso": "2026-12-18",
+      "fecha": "19-12",
+      "fecha_iso": "2026-12-19",
       "numeros": [
-        "37",
-        "40",
-        "78"
+        "36",
+        "71",
+        "89"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -4168,8 +4168,7 @@
         "50",
         "90",
         "42"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Americanas (NY)",
@@ -4191,8 +4190,7 @@
         "37",
         "40",
         "78"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Anguila",
@@ -4342,8 +4340,7 @@
         "43",
         "31",
         "74"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Leidsa",
@@ -4490,6 +4487,42 @@
       "numeros": [
         "13",
         "17",
+        "89"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Anguila",
+      "juego": "Anguila 6:00 PM",
+      "fecha": "19-12",
+      "fecha_iso": "2026-12-19",
+      "numeros": [
+        "77",
+        "12",
+        "89"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "La Primera",
+      "juego": "Primera Noche",
+      "fecha": "19-12",
+      "fecha_iso": "2026-12-19",
+      "numeros": [
+        "53",
+        "35",
+        "30"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "La Suerte",
+      "juego": "La Suerte Tarde",
+      "fecha": "19-12",
+      "fecha_iso": "2026-12-19",
+      "numeros": [
+        "36",
+        "71",
         "89"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
