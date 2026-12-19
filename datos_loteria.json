@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T13:37:27-04:00",
+  "actualizado": "2026-12-19T16:32:41-04:00",
   "zona_horaria": "America/Santo_Domingo",
   "fuente": "https://turifamax.com/api/v1/resultados",
   "en_vivo": true,
@@ -55,12 +55,12 @@
     {
       "empresa": "Americanas (NY)",
       "juego": "Florida Día",
-      "fecha": "18-12",
-      "fecha_iso": "2026-12-18",
+      "fecha": "19-12",
+      "fecha_iso": "2026-12-19",
       "numeros": [
-        "95",
-        "25",
-        "34"
+        "48",
+        "49",
+        "13"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -79,12 +79,12 @@
     {
       "empresa": "Lotería Nacional",
       "juego": "Gana Más",
-      "fecha": "18-12",
-      "fecha_iso": "2026-12-18",
+      "fecha": "19-12",
+      "fecha_iso": "2026-12-19",
       "numeros": [
-        "07",
-        "30",
-        "99"
+        "66",
+        "93",
+        "10"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -203,12 +203,12 @@
     {
       "empresa": "Americanas (NY)",
       "juego": "New York Tarde",
-      "fecha": "18-12",
-      "fecha_iso": "2026-12-18",
+      "fecha": "19-12",
+      "fecha_iso": "2026-12-19",
       "numeros": [
-        "44",
-        "20",
-        "65"
+        "13",
+        "17",
+        "89"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -4091,8 +4091,7 @@
         "95",
         "25",
         "34"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Lotería Nacional",
@@ -4103,8 +4102,7 @@
         "07",
         "30",
         "99"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "King Lottery",
@@ -4182,8 +4180,7 @@
         "44",
         "20",
         "65"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "La Suerte",
@@ -4458,6 +4455,42 @@
         "78",
         "18",
         "93"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Americanas (NY)",
+      "juego": "Florida Día",
+      "fecha": "19-12",
+      "fecha_iso": "2026-12-19",
+      "numeros": [
+        "48",
+        "49",
+        "13"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Lotería Nacional",
+      "juego": "Gana Más",
+      "fecha": "19-12",
+      "fecha_iso": "2026-12-19",
+      "numeros": [
+        "66",
+        "93",
+        "10"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Americanas (NY)",
+      "juego": "New York Tarde",
+      "fecha": "19-12",
+      "fecha_iso": "2026-12-19",
+      "numeros": [
+        "13",
+        "17",
+        "89"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     }
