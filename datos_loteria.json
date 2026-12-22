@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T07:44:33-04:00",
+  "actualizado": "2026-12-22T14:20:17-04:00",
   "zona_horaria": "America/Santo_Domingo",
   "fuente": "https://turifamax.com/api/v1/resultados",
   "en_vivo": true,
@@ -7,24 +7,24 @@
     {
       "empresa": "Anguila",
       "juego": "Anguila 10:00 AM",
-      "fecha": "21-12",
-      "fecha_iso": "2026-12-21",
+      "fecha": "22-12",
+      "fecha_iso": "2026-12-22",
       "numeros": [
-        "10",
-        "04",
-        "37"
+        "13",
+        "83",
+        "72"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "Anguila",
       "juego": "Anguila 1:00 PM",
-      "fecha": "21-12",
-      "fecha_iso": "2026-12-21",
+      "fecha": "22-12",
+      "fecha_iso": "2026-12-22",
       "numeros": [
-        "07",
-        "62",
-        "04"
+        "48",
+        "99",
+        "09"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -103,12 +103,12 @@
     {
       "empresa": "King Lottery",
       "juego": "King Lottery Día",
-      "fecha": "21-12",
-      "fecha_iso": "2026-12-21",
+      "fecha": "22-12",
+      "fecha_iso": "2026-12-22",
       "numeros": [
-        "35",
-        "80",
-        "91"
+        "40",
+        "46",
+        "76"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -127,12 +127,12 @@
     {
       "empresa": "LoteDom",
       "juego": "LoteDom Día",
-      "fecha": "21-12",
-      "fecha_iso": "2026-12-21",
+      "fecha": "22-12",
+      "fecha_iso": "2026-12-22",
       "numeros": [
-        "26",
-        "16",
-        "00"
+        "64",
+        "35",
+        "10"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -259,12 +259,12 @@
     {
       "empresa": "La Primera",
       "juego": "La Primera Día",
-      "fecha": "21-12",
-      "fecha_iso": "2026-12-21",
+      "fecha": "22-12",
+      "fecha_iso": "2026-12-22",
       "numeros": [
-        "06",
-        "56",
-        "07"
+        "72",
+        "91",
+        "42"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -283,12 +283,12 @@
     {
       "empresa": "Lotería Real",
       "juego": "Quiniela Real",
-      "fecha": "21-12",
-      "fecha_iso": "2026-12-21",
+      "fecha": "22-12",
+      "fecha_iso": "2026-12-22",
       "numeros": [
-        "84",
-        "16",
-        "47"
+        "52",
+        "93",
+        "12"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -307,12 +307,12 @@
     {
       "empresa": "La Suerte",
       "juego": "La Suerte Día",
-      "fecha": "21-12",
-      "fecha_iso": "2026-12-21",
+      "fecha": "22-12",
+      "fecha_iso": "2026-12-22",
       "numeros": [
-        "77",
         "32",
-        "48"
+        "56",
+        "32"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -4851,8 +4851,7 @@
         "10",
         "04",
         "37"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Anguila",
@@ -4863,8 +4862,7 @@
         "07",
         "62",
         "04"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "King Lottery",
@@ -4875,8 +4873,7 @@
         "35",
         "80",
         "91"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "LoteDom",
@@ -4887,8 +4884,7 @@
         "26",
         "16",
         "00"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "La Primera",
@@ -4899,8 +4895,7 @@
         "06",
         "56",
         "07"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Lotería Real",
@@ -4911,8 +4906,7 @@
         "84",
         "16",
         "47"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "La Suerte",
@@ -4923,8 +4917,7 @@
         "77",
         "32",
         "48"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Anguila",
@@ -5163,6 +5156,90 @@
         "45",
         "62",
         "58"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Anguila",
+      "juego": "Anguila 10:00 AM",
+      "fecha": "22-12",
+      "fecha_iso": "2026-12-22",
+      "numeros": [
+        "13",
+        "83",
+        "72"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Anguila",
+      "juego": "Anguila 1:00 PM",
+      "fecha": "22-12",
+      "fecha_iso": "2026-12-22",
+      "numeros": [
+        "48",
+        "99",
+        "09"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "King Lottery",
+      "juego": "King Lottery Día",
+      "fecha": "22-12",
+      "fecha_iso": "2026-12-22",
+      "numeros": [
+        "40",
+        "46",
+        "76"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "LoteDom",
+      "juego": "LoteDom Día",
+      "fecha": "22-12",
+      "fecha_iso": "2026-12-22",
+      "numeros": [
+        "64",
+        "35",
+        "10"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "La Primera",
+      "juego": "La Primera Día",
+      "fecha": "22-12",
+      "fecha_iso": "2026-12-22",
+      "numeros": [
+        "72",
+        "91",
+        "42"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Lotería Real",
+      "juego": "Quiniela Real",
+      "fecha": "22-12",
+      "fecha_iso": "2026-12-22",
+      "numeros": [
+        "52",
+        "93",
+        "12"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "La Suerte",
+      "juego": "La Suerte Día",
+      "fecha": "22-12",
+      "fecha_iso": "2026-12-22",
+      "numeros": [
+        "32",
+        "56",
+        "32"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     }
