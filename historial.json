@@ -20055,6 +20055,95 @@
      "51",
      "70"
     ]
+   },
+   {
+    "empresa": "Lotería Real",
+    "juego": "Lotería Real Noche",
+    "numeros": [
+     "08",
+     "95",
+     "83"
+    ]
+   },
+   {
+    "empresa": "Loteka",
+    "juego": "Loteka Noche",
+    "numeros": [
+     "09",
+     "16",
+     "02"
+    ]
+   },
+   {
+    "empresa": "Loteka",
+    "juego": "La Repartidera",
+    "numeros": [
+     "50"
+    ]
+   },
+   {
+    "empresa": "Americanas (NY)",
+    "juego": "Georgia Tarde",
+    "numeros": [
+     "15",
+     "58",
+     "02"
+    ]
+   },
+   {
+    "empresa": "Americanas (NY)",
+    "juego": "New Jersey Noche",
+    "numeros": [
+     "04",
+     "65",
+     "37"
+    ]
+   },
+   {
+    "empresa": "Americanas (NY)",
+    "juego": "Georgia Noche",
+    "numeros": [
+     "29",
+     "54",
+     "35"
+    ]
+   },
+   {
+    "empresa": "La Primera",
+    "juego": "Quinielón Noche",
+    "numeros": [
+     "11"
+    ]
+   },
+   {
+    "empresa": "La Primera",
+    "juego": "Loto 5",
+    "numeros": [
+     "38",
+     "28",
+     "21",
+     "06",
+     "05",
+     "06"
+    ]
+   },
+   {
+    "empresa": "Haiti Bolet",
+    "juego": "Haiti Bolet 5:30 PM",
+    "numeros": [
+     "76",
+     "61",
+     "96"
+    ]
+   },
+   {
+    "empresa": "Haiti Bolet",
+    "juego": "Haiti Bolet 6:30 PM",
+    "numeros": [
+     "42",
+     "47",
+     "82"
+    ]
    }
   ],
   "2026-12-23": [
@@ -20119,6 +20208,156 @@
      "59",
      "19",
      "31"
+    ]
+   },
+   {
+    "empresa": "Lotería Nacional",
+    "juego": "Gana Más",
+    "numeros": [
+     "33",
+     "14",
+     "06"
+    ]
+   },
+   {
+    "empresa": "Lotería Nacional",
+    "juego": "Juega + Pega +",
+    "numeros": [
+     "17",
+     "08",
+     "21",
+     "03",
+     "02"
+    ]
+   },
+   {
+    "empresa": "Lotería Real",
+    "juego": "Loto Pool",
+    "numeros": [
+     "86",
+     "27",
+     "35",
+     "65"
+    ]
+   },
+   {
+    "empresa": "Lotería Real",
+    "juego": "Tu Fecha",
+    "numeros": [
+     "17"
+    ]
+   },
+   {
+    "empresa": "Loteka",
+    "juego": "Loteka Dia",
+    "numeros": [
+     "90",
+     "18",
+     "23"
+    ]
+   },
+   {
+    "empresa": "Americanas (NY)",
+    "juego": "Georgia Día",
+    "numeros": [
+     "84",
+     "45",
+     "35"
+    ]
+   },
+   {
+    "empresa": "Americanas (NY)",
+    "juego": "New Jersey Día",
+    "numeros": [
+     "75",
+     "43",
+     "32"
+    ]
+   },
+   {
+    "empresa": "Americanas (NY)",
+    "juego": "Florida Día",
+    "numeros": [
+     "83",
+     "02",
+     "29"
+    ]
+   },
+   {
+    "empresa": "Americanas (NY)",
+    "juego": "New York Tarde",
+    "numeros": [
+     "04",
+     "72",
+     "98"
+    ]
+   },
+   {
+    "empresa": "La Primera",
+    "juego": "Quinielón Día",
+    "numeros": [
+     "96"
+    ]
+   },
+   {
+    "empresa": "La Suerte",
+    "juego": "La Suerte Tarde",
+    "numeros": [
+     "14",
+     "05",
+     "21"
+    ]
+   },
+   {
+    "empresa": "LoteDom",
+    "juego": "El Quemaito Mayor",
+    "numeros": [
+     "04"
+    ]
+   },
+   {
+    "empresa": "LoteDom",
+    "juego": "Super Palé Día",
+    "numeros": [
+     "97",
+     "04"
+    ]
+   },
+   {
+    "empresa": "LoteDom",
+    "juego": "Agarra 4",
+    "numeros": [
+     "97",
+     "28",
+     "04",
+     "04"
+    ]
+   },
+   {
+    "empresa": "Anguila",
+    "juego": "Anguila 6:00 PM",
+    "numeros": [
+     "16",
+     "15",
+     "67"
+    ]
+   },
+   {
+    "empresa": "Haiti Bolet",
+    "juego": "Haiti Bolet 10:30 AM",
+    "numeros": [
+     "72",
+     "46",
+     "39"
+    ]
+   },
+   {
+    "empresa": "Haiti Bolet",
+    "juego": "Haiti Bolet 11:30 PM",
+    "numeros": [
+     "08",
+     "33",
+     "80"
     ]
    }
   ]
