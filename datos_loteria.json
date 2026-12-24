@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T12:49:33-04:00",
+  "actualizado": "2026-12-24T17:43:32-04:00",
   "zona_horaria": "America/Santo_Domingo",
   "fuente": "https://turifamax.com/api/v1/resultados",
   "en_vivo": true,
@@ -19,12 +19,12 @@
     {
       "empresa": "Anguila",
       "juego": "Anguila 1:00 PM",
-      "fecha": "23-12",
-      "fecha_iso": "2026-12-23",
+      "fecha": "24-12",
+      "fecha_iso": "2026-12-24",
       "numeros": [
-        "77",
-        "09",
-        "40"
+        "41",
+        "69",
+        "85"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -55,12 +55,12 @@
     {
       "empresa": "Americanas (NY)",
       "juego": "Florida Día",
-      "fecha": "23-12",
-      "fecha_iso": "2026-12-23",
+      "fecha": "24-12",
+      "fecha_iso": "2026-12-24",
       "numeros": [
-        "83",
-        "02",
-        "29"
+        "45",
+        "35",
+        "99"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -233,11 +233,11 @@
     {
       "empresa": "Americanas (NY)",
       "juego": "New York Tarde",
-      "fecha": "23-12",
-      "fecha_iso": "2026-12-23",
+      "fecha": "24-12",
+      "fecha_iso": "2026-12-24",
       "numeros": [
-        "04",
-        "72",
+        "62",
+        "43",
         "98"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
@@ -269,24 +269,24 @@
     {
       "empresa": "La Primera",
       "juego": "Primera Noche",
-      "fecha": "23-12",
-      "fecha_iso": "2026-12-23",
+      "fecha": "24-12",
+      "fecha_iso": "2026-12-24",
       "numeros": [
-        "40",
-        "72",
-        "89"
+        "82",
+        "10",
+        "65"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "Lotería Real",
       "juego": "Quiniela Real",
-      "fecha": "23-12",
-      "fecha_iso": "2026-12-23",
+      "fecha": "24-12",
+      "fecha_iso": "2026-12-24",
       "numeros": [
-        "66",
-        "11",
-        "54"
+        "59",
+        "26",
+        "27"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -4859,8 +4859,7 @@
         "77",
         "09",
         "40"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "King Lottery",
@@ -4904,8 +4903,7 @@
         "66",
         "11",
         "54"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "La Suerte",
@@ -5046,8 +5044,7 @@
         "83",
         "02",
         "29"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Americanas (NY)",
@@ -5058,8 +5055,7 @@
         "04",
         "72",
         "98"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Americanas (NY)",
@@ -5364,8 +5360,7 @@
         "40",
         "72",
         "89"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Leidsa",
@@ -5587,6 +5582,66 @@
         "13",
         "25",
         "22"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Anguila",
+      "juego": "Anguila 1:00 PM",
+      "fecha": "24-12",
+      "fecha_iso": "2026-12-24",
+      "numeros": [
+        "41",
+        "69",
+        "85"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Americanas (NY)",
+      "juego": "Florida Día",
+      "fecha": "24-12",
+      "fecha_iso": "2026-12-24",
+      "numeros": [
+        "45",
+        "35",
+        "99"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Americanas (NY)",
+      "juego": "New York Tarde",
+      "fecha": "24-12",
+      "fecha_iso": "2026-12-24",
+      "numeros": [
+        "62",
+        "43",
+        "98"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "La Primera",
+      "juego": "Primera Noche",
+      "fecha": "24-12",
+      "fecha_iso": "2026-12-24",
+      "numeros": [
+        "82",
+        "10",
+        "65"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Lotería Real",
+      "juego": "Quiniela Real",
+      "fecha": "24-12",
+      "fecha_iso": "2026-12-24",
+      "numeros": [
+        "59",
+        "26",
+        "27"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     }
