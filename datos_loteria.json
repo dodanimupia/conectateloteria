@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T04:49:32-04:00",
+  "actualizado": "2026-12-25T12:06:07-04:00",
   "zona_horaria": "America/Santo_Domingo",
   "fuente": "https://turifamax.com/api/v1/resultados",
   "en_vivo": true,
@@ -127,12 +127,12 @@
     {
       "empresa": "LoteDom",
       "juego": "LoteDom Día",
-      "fecha": "24-12",
-      "fecha_iso": "2026-12-24",
+      "fecha": "25-12",
+      "fecha_iso": "2026-12-25",
       "numeros": [
-        "91",
-        "27",
-        "68"
+        "59",
+        "02",
+        "32"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -5235,8 +5235,7 @@
         "91",
         "27",
         "68"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "La Primera",
@@ -5693,6 +5692,18 @@
         "65",
         "90",
         "07"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "LoteDom",
+      "juego": "LoteDom Día",
+      "fecha": "25-12",
+      "fecha_iso": "2026-12-25",
+      "numeros": [
+        "59",
+        "02",
+        "32"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     }
