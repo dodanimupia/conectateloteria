@@ -20603,6 +20603,18 @@
      "06",
      "18"
     ]
+   },
+   {
+    "empresa": "Americanas (NY)",
+    "juego": "PowerBall",
+    "numeros": [
+     "31",
+     "64",
+     "46",
+     "55",
+     "41",
+     "19"
+    ]
    }
   ],
   "2026-12-24": [
@@ -20906,6 +20918,45 @@
      "89",
      "57",
      "05"
+    ]
+   },
+   {
+    "empresa": "Americanas (NY)",
+    "juego": "Florida Noche",
+    "numeros": [
+     "98",
+     "56",
+     "09"
+    ]
+   },
+   {
+    "empresa": "Loteka",
+    "juego": "Quiniela Loteka Noche",
+    "numeros": [
+     "59",
+     "06",
+     "20"
+    ]
+   },
+   {
+    "empresa": "Loteka",
+    "juego": "MegaLotto",
+    "numeros": [
+     "07",
+     "18",
+     "16",
+     "08",
+     "20",
+     "31"
+    ]
+   },
+   {
+    "empresa": "Americanas (NY)",
+    "juego": "New York Noche",
+    "numeros": [
+     "65",
+     "90",
+     "07"
     ]
    }
   ]
