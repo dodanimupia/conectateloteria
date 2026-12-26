@@ -21072,6 +21072,36 @@
      "45",
      "97"
     ]
+   },
+   {
+    "empresa": "Americanas (NY)",
+    "juego": "Florida Noche",
+    "numeros": [
+     "99",
+     "52",
+     "81"
+    ]
+   },
+   {
+    "empresa": "Lotería Real",
+    "juego": "Loto Real",
+    "numeros": [
+     "24",
+     "30",
+     "32",
+     "13",
+     "16",
+     "01"
+    ]
+   },
+   {
+    "empresa": "Americanas (NY)",
+    "juego": "New York Noche",
+    "numeros": [
+     "99",
+     "81",
+     "41"
+    ]
    }
   ]
  }
