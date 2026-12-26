@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T17:18:50-04:00",
+  "actualizado": "2026-12-25T21:26:16-04:00",
   "zona_horaria": "America/Santo_Domingo",
   "fuente": "https://www.loteriasdominicanas.com.do/",
   "en_vivo": true,
@@ -141,12 +141,12 @@
     {
       "empresa": "Lotería Real",
       "juego": "Lotería Real Noche",
-      "fecha": "24-12",
-      "fecha_iso": "2026-12-24",
+      "fecha": "25-12",
+      "fecha_iso": "2026-12-25",
       "numeros": [
-        "38",
-        "59",
-        "69"
+        "53",
+        "17",
+        "44"
       ],
       "fuente": "https://www.loteriasdominicanas.com.do/"
     },
@@ -272,12 +272,12 @@
     {
       "empresa": "Americanas (NY)",
       "juego": "Georgia Tarde",
-      "fecha": "24-12",
-      "fecha_iso": "2026-12-24",
+      "fecha": "25-12",
+      "fecha_iso": "2026-12-25",
       "numeros": [
-        "85",
-        "34",
-        "76"
+        "40",
+        "45",
+        "97"
       ],
       "fuente": "https://www.loteriasdominicanas.com.do/"
     },
@@ -5819,6 +5819,30 @@
         "02",
         "32",
         "91"
+      ],
+      "fuente": "https://www.loteriasdominicanas.com.do/"
+    },
+    {
+      "empresa": "Lotería Real",
+      "juego": "Lotería Real Noche",
+      "fecha": "25-12",
+      "fecha_iso": "2026-12-25",
+      "numeros": [
+        "53",
+        "17",
+        "44"
+      ],
+      "fuente": "https://www.loteriasdominicanas.com.do/"
+    },
+    {
+      "empresa": "Americanas (NY)",
+      "juego": "Georgia Tarde",
+      "fecha": "25-12",
+      "fecha_iso": "2026-12-25",
+      "numeros": [
+        "40",
+        "45",
+        "97"
       ],
       "fuente": "https://www.loteriasdominicanas.com.do/"
     }
