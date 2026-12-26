@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T03:40:35-04:00",
+  "actualizado": "2026-12-26T10:28:06-04:00",
   "zona_horaria": "America/Santo_Domingo",
   "fuente": "https://turifamax.com/api/v1/resultados",
   "en_vivo": true,
@@ -7,12 +7,12 @@
     {
       "empresa": "Anguila",
       "juego": "Anguila 10:00 AM",
-      "fecha": "24-12",
-      "fecha_iso": "2026-12-24",
+      "fecha": "26-12",
+      "fecha_iso": "2026-12-26",
       "numeros": [
-        "23",
-        "20",
-        "23"
+        "91",
+        "73",
+        "79"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -4895,8 +4895,7 @@
         "23",
         "20",
         "23"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "King Lottery",
@@ -5561,6 +5560,18 @@
         "99",
         "81",
         "41"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Anguila",
+      "juego": "Anguila 10:00 AM",
+      "fecha": "26-12",
+      "fecha_iso": "2026-12-26",
+      "numeros": [
+        "91",
+        "73",
+        "79"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     }
