@@ -1,9 +1,81 @@
 {
-  "actualizado": "2026-12-26T15:05:04-04:00",
+  "actualizado": "2026-12-26T18:45:00-04:00",
   "zona_horaria": "America/Santo_Domingo",
-  "fuente": "https://www.loteriasdominicanas.com.do/",
+  "fuente": "https://turifamax.com/api/v1/resultados",
   "en_vivo": true,
   "resultados": [
+    {
+      "empresa": "Anguila",
+      "juego": "Anguila 10:00 AM",
+      "fecha": "26-12",
+      "fecha_iso": "2026-12-26",
+      "numeros": [
+        "91",
+        "73",
+        "79"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Anguila",
+      "juego": "Anguila 1:00 PM",
+      "fecha": "26-12",
+      "fecha_iso": "2026-12-26",
+      "numeros": [
+        "11",
+        "81",
+        "64"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Anguila",
+      "juego": "Anguila 9:00 PM",
+      "fecha": "24-12",
+      "fecha_iso": "2026-12-24",
+      "numeros": [
+        "19",
+        "40",
+        "31"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Anguila",
+      "juego": "Anguila 6:00 PM",
+      "fecha": "26-12",
+      "fecha_iso": "2026-12-26",
+      "numeros": [
+        "15",
+        "44",
+        "25"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Americanas (NY)",
+      "juego": "Florida Día",
+      "fecha": "26-12",
+      "fecha_iso": "2026-12-26",
+      "numeros": [
+        "50",
+        "79",
+        "06"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Americanas (NY)",
+      "juego": "Florida Noche",
+      "fecha": "25-12",
+      "fecha_iso": "2026-12-25",
+      "numeros": [
+        "99",
+        "52",
+        "81"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
     {
       "empresa": "Lotería Nacional",
       "juego": "Gana Más",
@@ -14,7 +86,95 @@
         "41",
         "46"
       ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "King Lottery",
+      "juego": "King Lottery Noche",
+      "fecha": "24-12",
+      "fecha_iso": "2026-12-24",
+      "numeros": [
+        "23",
+        "54",
+        "55"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "King Lottery",
+      "juego": "King Lottery Día",
+      "fecha": "24-12",
+      "fecha_iso": "2026-12-24",
+      "numeros": [
+        "18",
+        "21",
+        "89"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Leidsa",
+      "juego": "Quiniela Leidsa",
+      "fecha": "23-12",
+      "fecha_iso": "2026-12-23",
+      "numeros": [
+        "65",
+        "87",
+        "07"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "LoteDom",
+      "juego": "LoteDom Día",
+      "fecha": "26-12",
+      "fecha_iso": "2026-12-26",
+      "numeros": [
+        "35",
+        "73",
+        "47"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Loteka",
+      "juego": "Quiniela Loteka Noche",
+      "fecha": "24-12",
+      "fecha_iso": "2026-12-24",
+      "numeros": [
+        "59",
+        "06",
+        "20"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Leidsa",
+      "juego": "Loto Pool",
+      "fecha": "23-12",
+      "fecha_iso": "2026-12-23",
+      "numeros": [
+        "03",
+        "24",
+        "08",
+        "21",
+        "18"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Loteka",
+      "juego": "Mega Chances",
+      "fecha": "24-12",
+      "fecha_iso": "2026-12-24",
+      "numeros": [
+        "62",
+        "16",
+        "98",
+        "89",
+        "21"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "Lotería Nacional",
@@ -26,21 +186,31 @@
         "73",
         "50"
       ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
+      "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
-      "empresa": "Lotería Nacional",
-      "juego": "Juega + Pega +",
+      "empresa": "Americanas (NY)",
+      "juego": "New York Noche",
+      "fecha": "25-12",
+      "fecha_iso": "2026-12-25",
+      "numeros": [
+        "99",
+        "81",
+        "41"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Americanas (NY)",
+      "juego": "New York Tarde",
       "fecha": "26-12",
       "fecha_iso": "2026-12-26",
       "numeros": [
-        "12",
-        "11",
-        "12",
-        "24",
-        "16"
+        "71",
+        "30",
+        "93"
       ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
+      "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "Leidsa",
@@ -52,7 +222,67 @@
         "04",
         "21"
       ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "La Primera",
+      "juego": "La Primera Día",
+      "fecha": "26-12",
+      "fecha_iso": "2026-12-26",
+      "numeros": [
+        "18",
+        "82",
+        "83"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "La Primera",
+      "juego": "Primera Noche",
+      "fecha": "24-12",
+      "fecha_iso": "2026-12-24",
+      "numeros": [
+        "82",
+        "10",
+        "65"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Lotería Real",
+      "juego": "Quiniela Real",
+      "fecha": "26-12",
+      "fecha_iso": "2026-12-26",
+      "numeros": [
+        "52",
+        "73",
+        "34"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "La Suerte",
+      "juego": "La Suerte Tarde",
+      "fecha": "26-12",
+      "fecha_iso": "2026-12-26",
+      "numeros": [
+        "67",
+        "19",
+        "08"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "La Suerte",
+      "juego": "La Suerte Día",
+      "fecha": "26-12",
+      "fecha_iso": "2026-12-26",
+      "numeros": [
+        "28",
+        "86",
+        "04"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "Leidsa",
@@ -81,33 +311,52 @@
         "80",
         "77"
       ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
+      "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
-      "empresa": "Leidsa",
-      "juego": "Quiniela Leidsa",
-      "fecha": "23-12",
-      "fecha_iso": "2026-12-23",
+      "empresa": "Loteka",
+      "juego": "MegaLotto",
+      "fecha": "24-12",
+      "fecha_iso": "2026-12-24",
       "numeros": [
-        "65",
-        "87",
-        "07"
-      ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
-    },
-    {
-      "empresa": "Leidsa",
-      "juego": "Loto Pool",
-      "fecha": "23-12",
-      "fecha_iso": "2026-12-23",
-      "numeros": [
-        "03",
-        "24",
+        "07",
+        "18",
+        "16",
         "08",
-        "21",
-        "18"
+        "20",
+        "31"
       ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Americanas (NY)",
+      "juego": "PowerBall",
+      "fecha": "23-12",
+      "fecha_iso": "2026-12-23",
+      "numeros": [
+        "31",
+        "64",
+        "46",
+        "55",
+        "41",
+        "19"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Lotería Real",
+      "juego": "Loto Real",
+      "fecha": "25-12",
+      "fecha_iso": "2026-12-25",
+      "numeros": [
+        "24",
+        "30",
+        "32",
+        "13",
+        "16",
+        "01"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "Leidsa",
@@ -124,17 +373,34 @@
         "06",
         "10"
       ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
+      "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
-      "empresa": "Lotería Real",
-      "juego": "Quiniela Real",
+      "empresa": "Americanas (NY)",
+      "juego": "Mega Millions",
+      "fecha": "22-12",
+      "fecha_iso": "2026-12-22",
+      "numeros": [
+        "50",
+        "32",
+        "20",
+        "13",
+        "17",
+        "20"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Lotería Nacional",
+      "juego": "Juega + Pega +",
       "fecha": "26-12",
       "fecha_iso": "2026-12-26",
       "numeros": [
-        "52",
-        "73",
-        "34"
+        "12",
+        "11",
+        "12",
+        "24",
+        "16"
       ],
       "fuente": "https://www.loteriasdominicanas.com.do/"
     },
@@ -199,20 +465,6 @@
     },
     {
       "empresa": "Loteka",
-      "juego": "Mega Chances",
-      "fecha": "24-12",
-      "fecha_iso": "2026-12-24",
-      "numeros": [
-        "62",
-        "16",
-        "98",
-        "89",
-        "21"
-      ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
-    },
-    {
-      "empresa": "Loteka",
       "juego": "La Repartidera",
       "fecha": "24-12",
       "fecha_iso": "2026-12-24",
@@ -247,30 +499,6 @@
     },
     {
       "empresa": "Americanas (NY)",
-      "juego": "Florida Día",
-      "fecha": "26-12",
-      "fecha_iso": "2026-12-26",
-      "numeros": [
-        "50",
-        "79",
-        "06"
-      ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
-    },
-    {
-      "empresa": "Americanas (NY)",
-      "juego": "New York Tarde",
-      "fecha": "24-12",
-      "fecha_iso": "2026-12-24",
-      "numeros": [
-        "62",
-        "43",
-        "98"
-      ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
-    },
-    {
-      "empresa": "Americanas (NY)",
       "juego": "Georgia Tarde",
       "fecha": "25-12",
       "fecha_iso": "2026-12-25",
@@ -278,30 +506,6 @@
         "40",
         "45",
         "97"
-      ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
-    },
-    {
-      "empresa": "Americanas (NY)",
-      "juego": "Florida Noche",
-      "fecha": "25-12",
-      "fecha_iso": "2026-12-25",
-      "numeros": [
-        "99",
-        "52",
-        "81"
-      ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
-    },
-    {
-      "empresa": "Americanas (NY)",
-      "juego": "New York Noche",
-      "fecha": "25-12",
-      "fecha_iso": "2026-12-25",
-      "numeros": [
-        "99",
-        "81",
-        "41"
       ],
       "fuente": "https://www.loteriasdominicanas.com.do/"
     },
@@ -331,35 +535,11 @@
     },
     {
       "empresa": "La Primera",
-      "juego": "La Primera Día",
-      "fecha": "26-12",
-      "fecha_iso": "2026-12-26",
-      "numeros": [
-        "18",
-        "82",
-        "83"
-      ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
-    },
-    {
-      "empresa": "La Primera",
       "juego": "Quinielón Día",
       "fecha": "26-12",
       "fecha_iso": "2026-12-26",
       "numeros": [
         "46"
-      ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
-    },
-    {
-      "empresa": "La Primera",
-      "juego": "Primera Noche",
-      "fecha": "24-12",
-      "fecha_iso": "2026-12-24",
-      "numeros": [
-        "82",
-        "10",
-        "65"
       ],
       "fuente": "https://www.loteriasdominicanas.com.do/"
     },
@@ -385,42 +565,6 @@
         "13",
         "06",
         "10"
-      ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
-    },
-    {
-      "empresa": "La Suerte",
-      "juego": "La Suerte Día",
-      "fecha": "26-12",
-      "fecha_iso": "2026-12-26",
-      "numeros": [
-        "28",
-        "86",
-        "04"
-      ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
-    },
-    {
-      "empresa": "La Suerte",
-      "juego": "La Suerte Tarde",
-      "fecha": "24-12",
-      "fecha_iso": "2026-12-24",
-      "numeros": [
-        "27",
-        "61",
-        "75"
-      ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
-    },
-    {
-      "empresa": "LoteDom",
-      "juego": "LoteDom Día",
-      "fecha": "26-12",
-      "fecha_iso": "2026-12-26",
-      "numeros": [
-        "35",
-        "73",
-        "47"
       ],
       "fuente": "https://www.loteriasdominicanas.com.do/"
     },
@@ -455,66 +599,6 @@
         "73",
         "47",
         "02"
-      ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
-    },
-    {
-      "empresa": "Anguila",
-      "juego": "Anguila 1:00 PM",
-      "fecha": "26-12",
-      "fecha_iso": "2026-12-26",
-      "numeros": [
-        "11",
-        "81",
-        "64"
-      ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
-    },
-    {
-      "empresa": "Anguila",
-      "juego": "Anguila 6:00 PM",
-      "fecha": "24-12",
-      "fecha_iso": "2026-12-24",
-      "numeros": [
-        "10",
-        "98",
-        "71"
-      ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
-    },
-    {
-      "empresa": "Anguila",
-      "juego": "Anguila 9:00 PM",
-      "fecha": "24-12",
-      "fecha_iso": "2026-12-24",
-      "numeros": [
-        "19",
-        "40",
-        "31"
-      ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
-    },
-    {
-      "empresa": "King Lottery",
-      "juego": "King Lottery Día",
-      "fecha": "24-12",
-      "fecha_iso": "2026-12-24",
-      "numeros": [
-        "18",
-        "21",
-        "89"
-      ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
-    },
-    {
-      "empresa": "King Lottery",
-      "juego": "King Lottery Noche",
-      "fecha": "24-12",
-      "fecha_iso": "2026-12-24",
-      "numeros": [
-        "23",
-        "54",
-        "55"
       ],
       "fuente": "https://www.loteriasdominicanas.com.do/"
     },
@@ -565,90 +649,6 @@
         "05"
       ],
       "fuente": "https://www.loteriasdominicanas.com.do/"
-    },
-    {
-      "empresa": "Anguila",
-      "juego": "Anguila 10:00 AM",
-      "fecha": "26-12",
-      "fecha_iso": "2026-12-26",
-      "numeros": [
-        "91",
-        "73",
-        "79"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
-    },
-    {
-      "empresa": "Loteka",
-      "juego": "Quiniela Loteka Noche",
-      "fecha": "24-12",
-      "fecha_iso": "2026-12-24",
-      "numeros": [
-        "59",
-        "06",
-        "20"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
-    },
-    {
-      "empresa": "Loteka",
-      "juego": "MegaLotto",
-      "fecha": "24-12",
-      "fecha_iso": "2026-12-24",
-      "numeros": [
-        "07",
-        "18",
-        "16",
-        "08",
-        "20",
-        "31"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
-    },
-    {
-      "empresa": "Americanas (NY)",
-      "juego": "PowerBall",
-      "fecha": "23-12",
-      "fecha_iso": "2026-12-23",
-      "numeros": [
-        "31",
-        "64",
-        "46",
-        "55",
-        "41",
-        "19"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
-    },
-    {
-      "empresa": "Lotería Real",
-      "juego": "Loto Real",
-      "fecha": "25-12",
-      "fecha_iso": "2026-12-25",
-      "numeros": [
-        "24",
-        "30",
-        "32",
-        "13",
-        "16",
-        "01"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
-    },
-    {
-      "empresa": "Americanas (NY)",
-      "juego": "Mega Millions",
-      "fecha": "22-12",
-      "fecha_iso": "2026-12-22",
-      "numeros": [
-        "50",
-        "32",
-        "20",
-        "13",
-        "17",
-        "20"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
     }
   ],
   "historial_reciente": [
@@ -4294,8 +4294,7 @@
         "33",
         "14",
         "06"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Lotería Nacional",
@@ -4633,7 +4632,7 @@
         "87",
         "07"
       ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
+      "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "Loteka",
@@ -4661,7 +4660,7 @@
         "06",
         "10"
       ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
+      "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "Leidsa",
@@ -4675,7 +4674,7 @@
         "21",
         "18"
       ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
+      "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "Loteka",
@@ -4700,7 +4699,7 @@
         "73",
         "50"
       ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
+      "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "Leidsa",
@@ -4712,7 +4711,7 @@
         "04",
         "21"
       ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
+      "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "La Primera",
@@ -4752,7 +4751,7 @@
         "80",
         "77"
       ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
+      "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "Lotería Real",
@@ -4907,7 +4906,7 @@
         "21",
         "89"
       ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
+      "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "LoteDom",
@@ -4940,8 +4939,7 @@
         "13",
         "25",
         "22"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Anguila",
@@ -4952,8 +4950,7 @@
         "41",
         "69",
         "85"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Americanas (NY)",
@@ -4975,8 +4972,7 @@
         "62",
         "43",
         "98"
-      ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
+      ]
     },
     {
       "empresa": "La Primera",
@@ -4988,7 +4984,7 @@
         "10",
         "65"
       ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
+      "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "Lotería Real",
@@ -5072,7 +5068,7 @@
         "89",
         "21"
       ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
+      "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "Loteka",
@@ -5188,8 +5184,7 @@
         "27",
         "61",
         "75"
-      ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
+      ]
     },
     {
       "empresa": "LoteDom",
@@ -5234,8 +5229,7 @@
         "10",
         "98",
         "71"
-      ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
+      ]
     },
     {
       "empresa": "Anguila",
@@ -5247,7 +5241,7 @@
         "40",
         "31"
       ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
+      "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "King Lottery",
@@ -5259,7 +5253,7 @@
         "54",
         "55"
       ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
+      "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "Haiti Bolet",
@@ -5382,8 +5376,7 @@
         "59",
         "02",
         "32"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Lotería Real",
@@ -5394,8 +5387,7 @@
         "34",
         "87",
         "03"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Lotería Real",
@@ -5441,8 +5433,7 @@
         "53",
         "54",
         "01"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "La Primera",
@@ -5453,8 +5444,7 @@
         "30",
         "55",
         "17"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "La Primera",
@@ -5534,7 +5524,7 @@
         "52",
         "81"
       ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
+      "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "Lotería Real",
@@ -5561,7 +5551,7 @@
         "81",
         "41"
       ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
+      "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "Anguila",
@@ -5585,7 +5575,7 @@
         "41",
         "46"
       ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
+      "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "Lotería Nacional",
@@ -5611,7 +5601,7 @@
         "73",
         "34"
       ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
+      "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "Lotería Real",
@@ -5682,7 +5672,7 @@
         "79",
         "06"
       ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
+      "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "La Primera",
@@ -5694,7 +5684,7 @@
         "82",
         "83"
       ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
+      "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "La Primera",
@@ -5716,7 +5706,7 @@
         "86",
         "04"
       ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
+      "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "LoteDom",
@@ -5728,7 +5718,7 @@
         "73",
         "47"
       ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
+      "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "LoteDom",
@@ -5774,7 +5764,7 @@
         "81",
         "64"
       ],
-      "fuente": "https://www.loteriasdominicanas.com.do/"
+      "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "Haiti Bolet",
@@ -5799,6 +5789,42 @@
         "25"
       ],
       "fuente": "https://www.loteriasdominicanas.com.do/"
+    },
+    {
+      "empresa": "Anguila",
+      "juego": "Anguila 6:00 PM",
+      "fecha": "26-12",
+      "fecha_iso": "2026-12-26",
+      "numeros": [
+        "15",
+        "44",
+        "25"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Americanas (NY)",
+      "juego": "New York Tarde",
+      "fecha": "26-12",
+      "fecha_iso": "2026-12-26",
+      "numeros": [
+        "71",
+        "30",
+        "93"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "La Suerte",
+      "juego": "La Suerte Tarde",
+      "fecha": "26-12",
+      "fecha_iso": "2026-12-26",
+      "numeros": [
+        "67",
+        "19",
+        "08"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
     }
   ]
 }
