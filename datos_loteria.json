@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T04:40:57-04:00",
+  "actualizado": "2026-12-27T11:41:59-04:00",
   "zona_horaria": "America/Santo_Domingo",
   "fuente": "https://turifamax.com/api/v1/resultados",
   "en_vivo": true,
@@ -7,12 +7,12 @@
     {
       "empresa": "Anguila",
       "juego": "Anguila 10:00 AM",
-      "fecha": "26-12",
-      "fecha_iso": "2026-12-26",
+      "fecha": "27-12",
+      "fecha_iso": "2026-12-27",
       "numeros": [
-        "91",
-        "73",
-        "79"
+        "01",
+        "18",
+        "06"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -5264,8 +5264,7 @@
         "91",
         "73",
         "79"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Lotería Nacional",
@@ -5710,6 +5709,18 @@
         "93",
         "91",
         "85"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Anguila",
+      "juego": "Anguila 10:00 AM",
+      "fecha": "27-12",
+      "fecha_iso": "2026-12-27",
+      "numeros": [
+        "01",
+        "18",
+        "06"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     }
