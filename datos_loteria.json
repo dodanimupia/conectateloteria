@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T11:41:59-04:00",
+  "actualizado": "2026-12-27T16:08:24-04:00",
   "zona_horaria": "America/Santo_Domingo",
   "fuente": "https://turifamax.com/api/v1/resultados",
   "en_vivo": true,
@@ -19,12 +19,12 @@
     {
       "empresa": "Anguila",
       "juego": "Anguila 1:00 PM",
-      "fecha": "26-12",
-      "fecha_iso": "2026-12-26",
+      "fecha": "27-12",
+      "fecha_iso": "2026-12-27",
       "numeros": [
-        "11",
-        "81",
-        "64"
+        "95",
+        "49",
+        "39"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -55,12 +55,12 @@
     {
       "empresa": "Americanas (NY)",
       "juego": "Florida Día",
-      "fecha": "26-12",
-      "fecha_iso": "2026-12-26",
+      "fecha": "27-12",
+      "fecha_iso": "2026-12-27",
       "numeros": [
-        "50",
-        "79",
-        "06"
+        "57",
+        "85",
+        "83"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -79,12 +79,12 @@
     {
       "empresa": "Lotería Nacional",
       "juego": "Gana Más",
-      "fecha": "26-12",
-      "fecha_iso": "2026-12-26",
+      "fecha": "27-12",
+      "fecha_iso": "2026-12-27",
       "numeros": [
-        "16",
-        "41",
-        "46"
+        "11",
+        "76",
+        "39"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -103,36 +103,36 @@
     {
       "empresa": "King Lottery",
       "juego": "King Lottery Día",
-      "fecha": "24-12",
-      "fecha_iso": "2026-12-24",
+      "fecha": "27-12",
+      "fecha_iso": "2026-12-27",
       "numeros": [
-        "18",
-        "21",
-        "89"
+        "78",
+        "41",
+        "21"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "Leidsa",
       "juego": "Quiniela Leidsa",
-      "fecha": "26-12",
-      "fecha_iso": "2026-12-26",
+      "fecha": "27-12",
+      "fecha_iso": "2026-12-27",
       "numeros": [
-        "42",
-        "18",
-        "07"
+        "83",
+        "28",
+        "34"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "LoteDom",
       "juego": "LoteDom Día",
-      "fecha": "26-12",
-      "fecha_iso": "2026-12-26",
+      "fecha": "27-12",
+      "fecha_iso": "2026-12-27",
       "numeros": [
-        "35",
-        "73",
-        "47"
+        "40",
+        "63",
+        "78"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -151,14 +151,14 @@
     {
       "empresa": "Leidsa",
       "juego": "Loto Pool",
-      "fecha": "26-12",
-      "fecha_iso": "2026-12-26",
+      "fecha": "27-12",
+      "fecha_iso": "2026-12-27",
       "numeros": [
-        "12",
-        "11",
-        "13",
-        "07",
-        "22"
+        "19",
+        "28",
+        "21",
+        "27",
+        "15"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -218,24 +218,24 @@
     {
       "empresa": "Americanas (NY)",
       "juego": "New York Tarde",
-      "fecha": "26-12",
-      "fecha_iso": "2026-12-26",
+      "fecha": "27-12",
+      "fecha_iso": "2026-12-27",
       "numeros": [
-        "71",
-        "30",
-        "93"
+        "77",
+        "72",
+        "98"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "Leidsa",
       "juego": "Pega 3 Más",
-      "fecha": "26-12",
-      "fecha_iso": "2026-12-26",
+      "fecha": "27-12",
+      "fecha_iso": "2026-12-27",
       "numeros": [
-        "43",
-        "49",
-        "15"
+        "33",
+        "12",
+        "49"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -257,12 +257,12 @@
     {
       "empresa": "La Primera",
       "juego": "La Primera Día",
-      "fecha": "26-12",
-      "fecha_iso": "2026-12-26",
+      "fecha": "27-12",
+      "fecha_iso": "2026-12-27",
       "numeros": [
-        "18",
-        "82",
-        "83"
+        "38",
+        "32",
+        "01"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -281,12 +281,12 @@
     {
       "empresa": "Lotería Real",
       "juego": "Quiniela Real",
-      "fecha": "26-12",
-      "fecha_iso": "2026-12-26",
+      "fecha": "27-12",
+      "fecha_iso": "2026-12-27",
       "numeros": [
-        "52",
-        "73",
-        "34"
+        "13",
+        "07",
+        "84"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -305,41 +305,41 @@
     {
       "empresa": "La Suerte",
       "juego": "La Suerte Día",
-      "fecha": "26-12",
-      "fecha_iso": "2026-12-26",
+      "fecha": "27-12",
+      "fecha_iso": "2026-12-27",
       "numeros": [
-        "28",
-        "86",
-        "04"
+        "17",
+        "06",
+        "76"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "Leidsa",
       "juego": "Super Kino TV",
-      "fecha": "26-12",
-      "fecha_iso": "2026-12-26",
+      "fecha": "27-12",
+      "fecha_iso": "2026-12-27",
       "numeros": [
-        "52",
+        "75",
+        "53",
+        "84",
+        "37",
+        "61",
         "49",
-        "10",
-        "74",
-        "55",
-        "41",
-        "12",
-        "79",
-        "47",
-        "04",
-        "02",
-        "11",
-        "56",
-        "28",
-        "09",
-        "78",
-        "17",
+        "26",
+        "54",
         "01",
-        "03",
-        "62"
+        "38",
+        "52",
+        "17",
+        "13",
+        "69",
+        "07",
+        "15",
+        "81",
+        "50",
+        "79",
+        "83"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -4613,8 +4613,7 @@
         "18",
         "21",
         "89"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "LoteDom",
@@ -5275,8 +5274,7 @@
         "16",
         "41",
         "46"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Lotería Nacional",
@@ -5301,8 +5299,7 @@
         "52",
         "73",
         "34"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Lotería Real",
@@ -5372,8 +5369,7 @@
         "50",
         "79",
         "06"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "La Primera",
@@ -5384,8 +5380,7 @@
         "18",
         "82",
         "83"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "La Primera",
@@ -5406,8 +5401,7 @@
         "28",
         "86",
         "04"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "LoteDom",
@@ -5418,8 +5412,7 @@
         "35",
         "73",
         "47"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "LoteDom",
@@ -5464,8 +5457,7 @@
         "11",
         "81",
         "64"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Haiti Bolet",
@@ -5512,8 +5504,7 @@
         "71",
         "30",
         "93"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "La Suerte",
@@ -5548,8 +5539,7 @@
         "42",
         "18",
         "07"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Loteka",
@@ -5591,8 +5581,7 @@
         "13",
         "07",
         "22"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Loteka",
@@ -5629,8 +5618,7 @@
         "43",
         "49",
         "15"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "La Primera",
@@ -5670,8 +5658,7 @@
         "01",
         "03",
         "62"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Americanas (NY)",
@@ -5721,6 +5708,181 @@
         "01",
         "18",
         "06"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Anguila",
+      "juego": "Anguila 1:00 PM",
+      "fecha": "27-12",
+      "fecha_iso": "2026-12-27",
+      "numeros": [
+        "95",
+        "49",
+        "39"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Americanas (NY)",
+      "juego": "Florida Día",
+      "fecha": "27-12",
+      "fecha_iso": "2026-12-27",
+      "numeros": [
+        "57",
+        "85",
+        "83"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Lotería Nacional",
+      "juego": "Gana Más",
+      "fecha": "27-12",
+      "fecha_iso": "2026-12-27",
+      "numeros": [
+        "11",
+        "76",
+        "39"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "King Lottery",
+      "juego": "King Lottery Día",
+      "fecha": "27-12",
+      "fecha_iso": "2026-12-27",
+      "numeros": [
+        "78",
+        "41",
+        "21"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Leidsa",
+      "juego": "Quiniela Leidsa",
+      "fecha": "27-12",
+      "fecha_iso": "2026-12-27",
+      "numeros": [
+        "83",
+        "28",
+        "34"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "LoteDom",
+      "juego": "LoteDom Día",
+      "fecha": "27-12",
+      "fecha_iso": "2026-12-27",
+      "numeros": [
+        "40",
+        "63",
+        "78"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Leidsa",
+      "juego": "Loto Pool",
+      "fecha": "27-12",
+      "fecha_iso": "2026-12-27",
+      "numeros": [
+        "19",
+        "28",
+        "21",
+        "27",
+        "15"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Americanas (NY)",
+      "juego": "New York Tarde",
+      "fecha": "27-12",
+      "fecha_iso": "2026-12-27",
+      "numeros": [
+        "77",
+        "72",
+        "98"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Leidsa",
+      "juego": "Pega 3 Más",
+      "fecha": "27-12",
+      "fecha_iso": "2026-12-27",
+      "numeros": [
+        "33",
+        "12",
+        "49"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "La Primera",
+      "juego": "La Primera Día",
+      "fecha": "27-12",
+      "fecha_iso": "2026-12-27",
+      "numeros": [
+        "38",
+        "32",
+        "01"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Lotería Real",
+      "juego": "Quiniela Real",
+      "fecha": "27-12",
+      "fecha_iso": "2026-12-27",
+      "numeros": [
+        "13",
+        "07",
+        "84"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "La Suerte",
+      "juego": "La Suerte Día",
+      "fecha": "27-12",
+      "fecha_iso": "2026-12-27",
+      "numeros": [
+        "17",
+        "06",
+        "76"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Leidsa",
+      "juego": "Super Kino TV",
+      "fecha": "27-12",
+      "fecha_iso": "2026-12-27",
+      "numeros": [
+        "75",
+        "53",
+        "84",
+        "37",
+        "61",
+        "49",
+        "26",
+        "54",
+        "01",
+        "38",
+        "52",
+        "17",
+        "13",
+        "69",
+        "07",
+        "15",
+        "81",
+        "50",
+        "79",
+        "83"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     }
