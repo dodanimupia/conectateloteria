@@ -21454,6 +21454,18 @@
      "91",
      "85"
     ]
+   },
+   {
+    "empresa": "Americanas (NY)",
+    "juego": "PowerBall",
+    "numeros": [
+     "66",
+     "27",
+     "52",
+     "65",
+     "40",
+     "03"
+    ]
    }
   ],
   "2026-12-27": [
@@ -21859,6 +21871,26 @@
      "39",
      "59",
      "14"
+    ]
+   },
+   {
+    "empresa": "Loteka",
+    "juego": "Quiniela Loteka Noche",
+    "numeros": [
+     "52",
+     "02",
+     "40"
+    ]
+   }
+  ],
+  "2026-12-28": [
+   {
+    "empresa": "Anguila",
+    "juego": "Anguila 10:00 AM",
+    "numeros": [
+     "81",
+     "07",
+     "70"
     ]
    }
   ]
