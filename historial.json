@@ -22308,6 +22308,18 @@
      "03",
      "34"
     ]
+   },
+   {
+    "empresa": "Americanas (NY)",
+    "juego": "PowerBall",
+    "numeros": [
+     "53",
+     "43",
+     "39",
+     "12",
+     "40",
+     "18"
+    ]
    }
   ],
   "2026-12-29": [
@@ -22540,6 +22552,24 @@
      "53",
      "38",
      "74"
+    ]
+   },
+   {
+    "empresa": "Americanas (NY)",
+    "juego": "Florida Noche",
+    "numeros": [
+     "42",
+     "98",
+     "98"
+    ]
+   },
+   {
+    "empresa": "Americanas (NY)",
+    "juego": "New York Noche",
+    "numeros": [
+     "19",
+     "45",
+     "22"
     ]
    }
   ]
