@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T14:12:21-04:00",
+  "actualizado": "2026-12-31T19:41:29-04:00",
   "zona_horaria": "America/Santo_Domingo",
   "fuente": "https://turifamax.com/api/v1/resultados",
   "en_vivo": true,
@@ -43,24 +43,24 @@
     {
       "empresa": "Anguila",
       "juego": "Anguila 6:00 PM",
-      "fecha": "30-12",
-      "fecha_iso": "2026-12-30",
+      "fecha": "31-12",
+      "fecha_iso": "2026-12-31",
       "numeros": [
-        "93",
-        "02",
-        "70"
+        "19",
+        "09",
+        "33"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
     {
       "empresa": "Americanas (NY)",
       "juego": "Florida Día",
-      "fecha": "30-12",
-      "fecha_iso": "2026-12-30",
+      "fecha": "31-12",
+      "fecha_iso": "2026-12-31",
       "numeros": [
-        "82",
-        "22",
-        "88"
+        "49",
+        "05",
+        "24"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -91,12 +91,12 @@
     {
       "empresa": "King Lottery",
       "juego": "King Lottery Noche",
-      "fecha": "30-12",
-      "fecha_iso": "2026-12-30",
+      "fecha": "31-12",
+      "fecha_iso": "2026-12-31",
       "numeros": [
-        "65",
-        "98",
-        "38"
+        "20",
+        "93",
+        "05"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -233,12 +233,12 @@
     {
       "empresa": "Americanas (NY)",
       "juego": "New York Tarde",
-      "fecha": "30-12",
-      "fecha_iso": "2026-12-30",
+      "fecha": "31-12",
+      "fecha_iso": "2026-12-31",
       "numeros": [
-        "07",
-        "52",
-        "11"
+        "77",
+        "74",
+        "75"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -269,12 +269,12 @@
     {
       "empresa": "La Primera",
       "juego": "Primera Noche",
-      "fecha": "30-12",
-      "fecha_iso": "2026-12-30",
+      "fecha": "31-12",
+      "fecha_iso": "2026-12-31",
       "numeros": [
-        "08",
-        "41",
-        "93"
+        "63",
+        "14",
+        "94"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -293,12 +293,12 @@
     {
       "empresa": "La Suerte",
       "juego": "La Suerte Tarde",
-      "fecha": "30-12",
-      "fecha_iso": "2026-12-30",
+      "fecha": "31-12",
+      "fecha_iso": "2026-12-31",
       "numeros": [
-        "39",
-        "75",
-        "48"
+        "51",
+        "60",
+        "03"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -6014,8 +6014,7 @@
         "82",
         "22",
         "88"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Americanas (NY)",
@@ -6026,8 +6025,7 @@
         "07",
         "52",
         "11"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Americanas (NY)",
@@ -6085,8 +6083,7 @@
         "39",
         "75",
         "48"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "LoteDom",
@@ -6142,8 +6139,7 @@
         "93",
         "02",
         "70"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Haiti Bolet",
@@ -6370,8 +6366,7 @@
         "08",
         "41",
         "93"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "La Primera",
@@ -6419,8 +6414,7 @@
         "65",
         "98",
         "38"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Haiti Bolet",
@@ -6566,6 +6560,78 @@
         "49",
         "27",
         "54"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Anguila",
+      "juego": "Anguila 6:00 PM",
+      "fecha": "31-12",
+      "fecha_iso": "2026-12-31",
+      "numeros": [
+        "19",
+        "09",
+        "33"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Americanas (NY)",
+      "juego": "Florida Día",
+      "fecha": "31-12",
+      "fecha_iso": "2026-12-31",
+      "numeros": [
+        "49",
+        "05",
+        "24"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "King Lottery",
+      "juego": "King Lottery Noche",
+      "fecha": "31-12",
+      "fecha_iso": "2026-12-31",
+      "numeros": [
+        "20",
+        "93",
+        "05"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Americanas (NY)",
+      "juego": "New York Tarde",
+      "fecha": "31-12",
+      "fecha_iso": "2026-12-31",
+      "numeros": [
+        "77",
+        "74",
+        "75"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "La Primera",
+      "juego": "Primera Noche",
+      "fecha": "31-12",
+      "fecha_iso": "2026-12-31",
+      "numeros": [
+        "63",
+        "14",
+        "94"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "La Suerte",
+      "juego": "La Suerte Tarde",
+      "fecha": "31-12",
+      "fecha_iso": "2026-12-31",
+      "numeros": [
+        "51",
+        "60",
+        "03"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     }
