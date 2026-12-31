@@ -22642,6 +22642,18 @@
      "42",
      "53"
     ]
+   },
+   {
+    "empresa": "Americanas (NY)",
+    "juego": "Mega Millions",
+    "numeros": [
+     "55",
+     "02",
+     "28",
+     "52",
+     "08",
+     "05"
+    ]
    }
   ],
   "2026-12-30": [
@@ -23052,6 +23064,24 @@
      "01",
      "59",
      "45"
+    ]
+   },
+   {
+    "empresa": "Loteka",
+    "juego": "Quiniela Loteka Noche",
+    "numeros": [
+     "43",
+     "40",
+     "76"
+    ]
+   },
+   {
+    "empresa": "Americanas (NY)",
+    "juego": "New York Noche",
+    "numeros": [
+     "06",
+     "16",
+     "01"
     ]
    }
   ]
