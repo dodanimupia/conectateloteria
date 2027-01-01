@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T08:43:20-04:00",
+  "actualizado": "2027-01-01T16:33:55-04:00",
   "zona_horaria": "America/Santo_Domingo",
   "fuente": "https://turifamax.com/api/v1/resultados",
   "en_vivo": true,
@@ -55,12 +55,12 @@
     {
       "empresa": "Americanas (NY)",
       "juego": "Florida Día",
-      "fecha": "31-12",
-      "fecha_iso": "2026-12-31",
+      "fecha": "01-01",
+      "fecha_iso": "2027-01-01",
       "numeros": [
-        "49",
-        "05",
-        "24"
+        "30",
+        "38",
+        "86"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -127,12 +127,12 @@
     {
       "empresa": "LoteDom",
       "juego": "LoteDom Día",
-      "fecha": "31-12",
-      "fecha_iso": "2026-12-31",
+      "fecha": "01-01",
+      "fecha_iso": "2027-01-01",
       "numeros": [
-        "44",
-        "80",
-        "86"
+        "55",
+        "84",
+        "48"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -220,12 +220,12 @@
     {
       "empresa": "Americanas (NY)",
       "juego": "New York Tarde",
-      "fecha": "31-12",
-      "fecha_iso": "2026-12-31",
+      "fecha": "01-01",
+      "fecha_iso": "2027-01-01",
       "numeros": [
-        "77",
-        "74",
-        "75"
+        "83",
+        "34",
+        "50"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -259,12 +259,12 @@
     {
       "empresa": "La Primera",
       "juego": "La Primera Día",
-      "fecha": "31-12",
-      "fecha_iso": "2026-12-31",
+      "fecha": "01-01",
+      "fecha_iso": "2027-01-01",
       "numeros": [
-        "74",
-        "57",
-        "61"
+        "15",
+        "33",
+        "44"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -283,12 +283,12 @@
     {
       "empresa": "Lotería Real",
       "juego": "Quiniela Real",
-      "fecha": "31-12",
-      "fecha_iso": "2026-12-31",
+      "fecha": "01-01",
+      "fecha_iso": "2027-01-01",
       "numeros": [
-        "81",
-        "29",
-        "31"
+        "07",
+        "54",
+        "75"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -6183,8 +6183,7 @@
         "44",
         "80",
         "86"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "La Primera",
@@ -6195,8 +6194,7 @@
         "74",
         "57",
         "61"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Lotería Real",
@@ -6207,8 +6205,7 @@
         "81",
         "29",
         "31"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "La Suerte",
@@ -6243,8 +6240,7 @@
         "49",
         "05",
         "24"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "King Lottery",
@@ -6267,8 +6263,7 @@
         "77",
         "74",
         "75"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "La Primera",
@@ -6342,6 +6337,66 @@
         "73",
         "14",
         "98"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Americanas (NY)",
+      "juego": "Florida Día",
+      "fecha": "01-01",
+      "fecha_iso": "2027-01-01",
+      "numeros": [
+        "30",
+        "38",
+        "86"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "LoteDom",
+      "juego": "LoteDom Día",
+      "fecha": "01-01",
+      "fecha_iso": "2027-01-01",
+      "numeros": [
+        "55",
+        "84",
+        "48"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Americanas (NY)",
+      "juego": "New York Tarde",
+      "fecha": "01-01",
+      "fecha_iso": "2027-01-01",
+      "numeros": [
+        "83",
+        "34",
+        "50"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "La Primera",
+      "juego": "La Primera Día",
+      "fecha": "01-01",
+      "fecha_iso": "2027-01-01",
+      "numeros": [
+        "15",
+        "33",
+        "44"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Lotería Real",
+      "juego": "Quiniela Real",
+      "fecha": "01-01",
+      "fecha_iso": "2027-01-01",
+      "numeros": [
+        "07",
+        "54",
+        "75"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     }

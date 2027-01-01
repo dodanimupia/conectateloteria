@@ -23242,6 +23242,53 @@
      "98"
     ]
    }
+  ],
+  "2027-01-01": [
+   {
+    "empresa": "Americanas (NY)",
+    "juego": "Florida Día",
+    "numeros": [
+     "30",
+     "38",
+     "86"
+    ]
+   },
+   {
+    "empresa": "LoteDom",
+    "juego": "LoteDom Día",
+    "numeros": [
+     "55",
+     "84",
+     "48"
+    ]
+   },
+   {
+    "empresa": "Americanas (NY)",
+    "juego": "New York Tarde",
+    "numeros": [
+     "83",
+     "34",
+     "50"
+    ]
+   },
+   {
+    "empresa": "La Primera",
+    "juego": "La Primera Día",
+    "numeros": [
+     "15",
+     "33",
+     "44"
+    ]
+   },
+   {
+    "empresa": "Lotería Real",
+    "juego": "Quiniela Real",
+    "numeros": [
+     "07",
+     "54",
+     "75"
+    ]
+   }
   ]
  }
 }
