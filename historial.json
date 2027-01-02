@@ -23300,6 +23300,24 @@
      "06",
      "01"
     ]
+   },
+   {
+    "empresa": "Americanas (NY)",
+    "juego": "Florida Noche",
+    "numeros": [
+     "50",
+     "50",
+     "10"
+    ]
+   },
+   {
+    "empresa": "Americanas (NY)",
+    "juego": "New York Noche",
+    "numeros": [
+     "41",
+     "78",
+     "11"
+    ]
    }
   ]
  }
