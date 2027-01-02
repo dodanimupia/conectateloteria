@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T16:33:55-04:00",
+  "actualizado": "2027-01-01T21:38:26-04:00",
   "zona_horaria": "America/Santo_Domingo",
   "fuente": "https://turifamax.com/api/v1/resultados",
   "en_vivo": true,
@@ -363,15 +363,15 @@
     {
       "empresa": "Lotería Real",
       "juego": "Loto Real",
-      "fecha": "29-12",
-      "fecha_iso": "2026-12-29",
+      "fecha": "01-01",
+      "fecha_iso": "2027-01-01",
       "numeros": [
-        "07",
-        "26",
-        "27",
-        "17",
-        "19",
-        "38"
+        "10",
+        "20",
+        "04",
+        "24",
+        "06",
+        "01"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     },
@@ -5358,8 +5358,7 @@
         "17",
         "19",
         "38"
-      ],
-      "fuente": "https://turifamax.com/api/v1/resultados"
+      ]
     },
     {
       "empresa": "Loteka",
@@ -6397,6 +6396,21 @@
         "07",
         "54",
         "75"
+      ],
+      "fuente": "https://turifamax.com/api/v1/resultados"
+    },
+    {
+      "empresa": "Lotería Real",
+      "juego": "Loto Real",
+      "fecha": "01-01",
+      "fecha_iso": "2027-01-01",
+      "numeros": [
+        "10",
+        "20",
+        "04",
+        "24",
+        "06",
+        "01"
       ],
       "fuente": "https://turifamax.com/api/v1/resultados"
     }
